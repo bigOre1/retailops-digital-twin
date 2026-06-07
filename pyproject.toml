@@ -1,0 +1,10 @@
+[project]
+name = "retailops-digital-twin"
+version = "0.1.0"
+description = "AI-assisted retail checkout staffing optimizer using forecasting, simulation, and optimization."
+authors = [{name = "Oreoluwa Atobatele"}]
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
