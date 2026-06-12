@@ -93,15 +93,4 @@ Python, Pandas, SimPy, FastAPI, Streamlit, Pytest, Docker, GitHub Actions, data 
 - The dataset is synthetic and designed for portfolio demonstration.
 - Future improvements could include Prophet, ARIMA, or machine-learning forecasting; real POS data integration; an LLM-powered reporting layer; and more advanced optimization methods.
 
----
-
-## Interview Talking Points
-
-- The demand component is a baseline hourly estimate using historical averages, not a complex time-series model.
-- The simulation is the core technical component. It models customer arrivals, queues, service time, checkout routing, throughput, wait time, and utilization.
-- The optimizer runs multiple staffing scenarios and ranks them by service-target compliance and hourly operating cost.
-- The executive summary is currently rule-based so the project can run locally without paid API keys.
-
-## Disclaimer
-
 This is a synthetic academic and portfolio project. It is not affiliated with any grocery retailer.
